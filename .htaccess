@@ -1,0 +1,16 @@
+# This file is used for URL rewriting and other server configurations.
+
+RewriteEngine On
+
+# Redirect to the public directory
+RewriteRule ^$ public/ [L]
+RewriteRule (.*) public/$1 [L]
+
+# Handle 404 errors
+ErrorDocument 404 /404.php
+
+# Prevent access to sensitive files
+<FilesMatch "\.(htaccess|ini|log|env)$">
+    Order Allow,Deny
+    Deny from all
+</FilesMatch>

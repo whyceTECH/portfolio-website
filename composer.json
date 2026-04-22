@@ -1,0 +1,22 @@
+{
+  "name": "portfolio-website",
+  "description": "A simple portfolio website to showcase projects.",
+  "type": "project",
+  "require": {
+    "php": "^7.4 || ^8.0",
+    "twig/twig": "^3.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "App\\": "src/"
+    }
+  },
+  "require-dev": {
+    "phpunit/phpunit": "^9.0"
+  },
+  "scripts": {
+    "test": "phpunit"
+  },
+  "minimum-stability": "stable",
+  "prefer-stable": true
+}
